@@ -1,0 +1,13 @@
+{
+  "name": "create-opensoft-backend",
+  "version": "1.0.0",
+  "type": "module",
+  "bin": {
+    "create-opensoft-backend": "./bin/index.js"
+  },
+  "dependencies": {
+    "chalk": "^5.0.0",
+    "fs-extra": "^11.0.0",
+    "inquirer": "^9.0.0"
+  }
+}
